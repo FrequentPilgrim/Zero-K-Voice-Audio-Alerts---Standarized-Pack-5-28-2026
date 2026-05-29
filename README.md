@@ -30,9 +30,13 @@ This is a cleaned and standardized set of voice alert widgets for Zero-K.
            └── ... (all required .ogg files)
    ```
 
-3. Start (or restart) Zero-K.
-4. Go to **Settings → Audio → Audio Alerts** to enable the alerts you want (they should be on by default).
-5. The **Voice Alerts Master Volume** slider controls the volume of all these alerts.
+4. Start (or restart) Zero-K.
+5. Start a singleplayer skirmish. Pause the game once it has started.
+6. Enter the pause menu with ESC. and go to Settings → Misc.
+7. Click on 'Show Advanced Settings'
+8. Navigate to Settings → Misc. → 'Local Widget Config' . Make sure both options for 'Enable Local Widgets' and 'Load Local Widgets first' are checked.
+9. Type "/Luaui reload" into the chat OR start a new skirmish (this allows the settings to refresh).
+10. Go to **Settings → Audio → Audio Alerts** to enable the alerts you want (they should be on by default).
 
 ## Notes
 
